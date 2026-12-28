@@ -3,7 +3,7 @@
 A full-stack web application built to support campus management workflows through a Spring Boot REST API and a React-based frontend.
 
 ## 📸 Application Screenshots
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/sarthaksaini01/smart_campus_management?utm_source=readme&utm_medium=badge)
 ### Login Page
 ![Login Page](screenshots/login-page.png)
 
